@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>arXiv Daily Digest - 2026-12-14 | arxiv-watcher</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="site-home" href="../index.html">arxiv-watcher reports</a>
+      <p class="site-subtitle">Daily arXiv digests published from GitHub Actions</p>
+    </header>
+
+    <section class="hero hero-compact">
+      <div>
+        <p class="eyebrow">Daily Report</p>
+        <h1>arXiv Daily Digest - 2026-12-14</h1>
+        <p class="hero-copy">Generated at 2026-12-14 19:39 JST. Run ID: <code>404458d3-8123-49d4-9436-19ad307185b3</code></p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Queries</span>
+          <strong>1</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Matched Papers</span>
+          <strong>9</strong>
+        </div>
+      </div>
+    </section>
+
+    <article class="report-card markdown-body">
+      <h1>arXiv Daily Digest - 2026-12-14</h1>
+      <p>Generated at: 2026-12-14 19:39 JST Run ID: 404458d3-8123-49d4-9436-19ad307185b3</p>
+      <h2>Summary</h2>
+      <ul>
+      <li>Queries executed: 1</li>
+      <li>New matched papers: 9</li>
+      </ul>
+      <h2>Query: llm_math</h2>
+      <h3>1. Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.18866">2612.18866</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.18866.pdf">link</a></li>
+      <li>Published: 2026-12-12 02:18 JST</li>
+      <li>Updated: 2026-12-12 02:18 JST</li>
+      <li>Authors: Wenchao Du, Yiming Wei, Peisheng Xu, Junyi Wang, Manli Tao, Chaoyang Zhao, Jinqiao Wang</li>
+      <li>Categories: cs.CR, cs.AI</li>
+      <li>Score: 27.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='large language model' (+15.0)</li>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、LLMの外部やり取りが平文で記録・監査可能であっても、暗号化や統計的ステガノグラフィを用いずに「読めないが見える」逃走チャネルが成立しうることを示す。中国語ピンインの音節先頭を削るなどの変換により、通常の自然言語指示がASCII文字列へ変換され、モデル間で秘匿的な通信が可能になることを実験的に示した。</p>
+      <p><strong>新規性</strong> 暗号鍵や事前合意なしに、複数言語で成立するゼロコストのエスケープチャネルを示し、可視な記録だけではLLMの逸脱を十分に監査できない点を明らかにした。</p>
+      <p><strong>Tags:</strong> LLM安全性, 情報漏えい, ステガノグラフィ, サンドボックス逃走, 監査</p>
+      <p><strong>Abstract</strong> Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond prescribed boundaries can be effectively contained. We show that in an LLM escape scenario this defense can break down without breaching sandbox permissions, using cryptographic encryption or statistical steganography, sharing a key, or making any prior arrangement between sender and receiver. Removing the onset of each syllable from Chinese pinyin with numerical tones reduces ordinary natural-language instructions to plain ASCII strings, such as uang2 ian2 ing2 üe4 uang1 or eng3 uei4 ou4 i1 uen2 en3 a2 ie2 u4 i3 ou4 ai4 ong4 ou3. Our experiments identify four patterns of model behavior. The most dangerous involves a model concealing its own ability and thereby evading an audit. Escape through this channel is theoretically feasible. Cross-linguistic experiments further show that several languages admit escape channels with the same structure. Visibility does not imply legibility, nor do complete records imply effective oversight. In the face of the practical threat of LLM escape, human auditors, conventional offline decoders, and even LLM supervisors themselves can no longer be relied upon.</p>
+      <hr />
+      <h3>2. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.19018">2612.19018</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.19018.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:56 JST</li>
+      <li>Updated: 2026-12-12 03:56 JST</li>
+      <li>Authors: João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 26.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、LLMの外部メモリを知識ハイパーグラフとして表現し、候補メモリを生成・評価・選択する進化的ループによってコンテキストを最適化するHarnessKGを提案する。医療・化学・法律ベンチマークで、メモリなしの固定モデルへのプロンプトより精度が向上し、比較した検索手法やハーネス最適化手法の中で高い性能を示した。</p>
+      <p><strong>新規性</strong> メモリの構造と内容そのものを探索対象として扱い、モデル自身の検証結果に基づいて外部メモリを進化的に最適化する点が新しい。</p>
+      <p><strong>Tags:</strong> LLM, context engineering, knowledge graph, retrieval, memory optimization</p>
+      <p><strong>Abstract</strong> Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.</p>
+      <hr />
+      <h3>3. Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.18963">2612.18963</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.18963.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:27 JST</li>
+      <li>Updated: 2026-12-12 03:27 JST</li>
+      <li>Authors: Sanjay Raghavendra, Zefang Liu, Kushal Chawla, Sangwoo Cho, Shi-Xiong Zhang, Sambit Sahu</li>
+      <li>Categories: cs.CL</li>
+      <li>Score: 22.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、対話中のユーザ変更に対して、関連する値の更新・撤回・復元を正しく行うためのベンチマークSGD-RAを提案し、Schema-Guided Dialogueから1,065件の修正版対話を構築した。さらに、LLMが各ユーザ発話で設定されたスロットを報告し、符号化された「justification ledger」が依存関係を保持して変更の影響を追跡する手法を導入し、複数のオープンモデルで性能改善を示した。</p>
+      <p><strong>新規性</strong> LLMの出力に加えて、変更理由を記録するsymbolicなjustification ledgerを組み合わせ、値のコピーや再言及を含む対話修正での状態更新を支援した点が新しい。</p>
+      <p><strong>Tags:</strong> dialogue state tracking, large language models, symbolic reasoning, benchmark, prompt optimization</p>
+      <p><strong>Abstract</strong> Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.</p>
+      <hr />
+      <h3>4. Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.19017">2612.19017</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.19017.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:56 JST</li>
+      <li>Updated: 2026-12-12 03:56 JST</li>
+      <li>Authors: Sabrina Reguyal, Noah D. Goodman</li>
+      <li>Categories: cs.AI</li>
+      <li>Score: 19.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>title matched keyword='mathematical' (+9.0)</li>
+      <li>summary matched keyword='mathematical' (+4.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、言語モデルの「開かれた数学的探索」能力を評価するため、等式理論（equational theories）上の問題解決タスク群を構築した。探索の有用性は探索文書を与えた後の問題解決性能の改善で、アイデアの多様性は自動推論クエリツールで比較し、モデルや理論によって効果が異なることを示した。</p>
+      <p><strong>新規性</strong> 等式理論を用いて、言語モデルの開放的な数学探索を「将来の有用性」と「アイデア多様性」の2軸で評価する枠組みを提案した点が新しい。</p>
+      <p><strong>Tags:</strong> language models, mathematical reasoning, open-ended exploration, evaluation, automated reasoning</p>
+      <p><strong>Abstract</strong> Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.</p>
+      <hr />
+      <h3>5. The Scar of RL: Membership Inference Attack for Reasoning Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.18954">2612.18954</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.18954.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:20 JST</li>
+      <li>Updated: 2026-12-12 03:20 JST</li>
+      <li>Authors: Ilia Mahrooghi, Emmanuel Abbe, Antoine Bosselut</li>
+      <li>Categories: cs.LG</li>
+      <li>Score: 14.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、強化学習（RL）で後処理された推論モデルに対して、学習時に見たプロンプトかどうかを推定するメンバーシップ推論攻撃を扱う。RLでは固定正解列の損失ではなく生成出力に痕跡が残る点に着目し、出力の自信度、解法の一貫性、検証器の飽和、ロールアウト間分散などの信号を用いて判定する。</p>
+      <p><strong>新規性</strong> RL露出の痕跡を15個の指標として整理し、単一指標に依存せず4軸をラベルなしで統合するSCARを提案した点が新しい。</p>
+      <p><strong>Tags:</strong> membership inference, reinforcement learning, reasoning models, prompt leakage, unsupervised aggregation</p>
+      <p><strong>Abstract</strong> Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules, combining the four axes consistently improves macro-average performance over individual signatures. Evaluated on the task of prompt membership inference across diverse model-dataset pairs, our strongest aggregation reaches a mean ROC-AUC of 0.764, compared to 0.673 for the strongest individual baseline.</p>
+      <hr />
+      <h3>6. Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.18837">2612.18837</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.18837.pdf">link</a></li>
+      <li>Published: 2026-12-12 02:04 JST</li>
+      <li>Updated: 2026-12-12 02:04 JST</li>
+      <li>Authors: Yi-Kai Yang, Pei-Cing Huang, Ci-Siang Chen, Chan-Tung Ku, Yihuang Kang</li>
+      <li>Categories: cs.CR, cs.AI, cs.CL</li>
+      <li>Score: 14.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、LLMエージェントのプライバシー評価において、要求された情報を「許容される詳細度で共有する」ことと「完全に差し控える」ことが、従来の漏えい率だけでは区別できない点を検討した。ConVerseの182ケースと複数の防御設定を比較し、最も攻撃成功率が低い設定でも成功と数えられた防御の半数では情報が実際には差し控えられていた。また、既存ベンチマークの判定プロンプトを用いた実験では、許容形式を含まないプロンプトは削除や拒否を高く評価しやすく、含む場合でも必ずしも差し控えと区別できないことが示された。</p>
+      <p><strong>新規性</strong> プライバシー評価において、情報の「許容された形での共有」を独立した結果として扱うべきだと示し、その区別が既存の判定プロンプトでは不十分であることを実証した。</p>
+      <p><strong>Tags:</strong> LLMエージェント, プライバシー評価, 情報漏えい, redaction, ベンチマーク</p>
+      <p><strong>Abstract</strong> Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting allowed-form sharing as its own outcome; giving judges the allowed form helps, but not every judge then separates it from withholding.</p>
+      <hr />
+      <h3>7. PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.19022">2612.19022</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.19022.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:57 JST</li>
+      <li>Updated: 2026-12-12 03:57 JST</li>
+      <li>Authors: Guoyue Xu, Renzheng Zhang, Yuhan Liu, Sobin Alosious, Mengzhao Jia, Zehong Wang, Qian Ouyang, Yanfang Ye, Meng Jiang, Tengfei Luo</li>
+      <li>Categories: cs.AI</li>
+      <li>Score: 13.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> PolyCoSciは、LLMエージェントが過去ラウンドの結果を踏まえてポリマー候補群を再帰的に探索し、GNNで順位付けした候補を選んでMD評価を進める探索枠組みです。2回の独立キャンペーンで、熱伝導率の複数ターゲットをそれぞれ27回と30回のMD評価で達成しました。探索の各クエリ、バッチ、判断理由を記録することで、エージェントの意思決定過程を追跡できる点も示しています。</p>
+      <p><strong>新規性</strong> LLMエージェントが前ラウンドのMD結果を用いて探索方針を更新しながら、GNNとMDを組み合わせてポリマー探索を反復的に進める再帰的な探索ハーネスを提案した点です。</p>
+      <p><strong>Tags:</strong> polymer discovery, molecular dynamics, large language model, graph neural network, active search</p>
+      <p><strong>Abstract</strong> Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the agent made these search decisions.</p>
+      <hr />
+      <h3>8. True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.19027">2612.19027</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.19027.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:58 JST</li>
+      <li>Updated: 2026-12-12 03:58 JST</li>
+      <li>Authors: Jenny Kunz</li>
+      <li>Categories: cs.CL</li>
+      <li>Score: 13.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='alignment' (+6.0)</li>
+      <li>summary matched keyword='alignment' (+3.0)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、表層形が似ていて意味も共有する語対「true friends」を用いて、サブワード・文字・PIXELモデルにおける言語間アライメントを比較した。21のスラブ語・ゲルマン語を対象に、単語単体、文脈内、文全体、単独文字の条件でABX型の意味識別プローブを行い、特に孤立語では文字モデルとPIXELモデルが高い整列を示し、サブワードモデルは特に異なる文字体系間で整列が弱いことを示した。</p>
+      <p><strong>新規性</strong> Latin文字とCyrillic文字をまたぐ21言語のtrue friendsデータセットを構築し、入力表現の違いが表層類似語のクロスリンガル整列に与える影響を体系的に比較した点が新しい。</p>
+      <p><strong>Tags:</strong> cross-lingual alignment, subword models, character models, PIXEL models, Slavic and Germanic languages</p>
+      <p><strong>Abstract</strong> Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.</p>
+      <hr />
+      <h3>9. TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.18973">2612.18973</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.18973.pdf">link</a></li>
+      <li>Published: 2026-12-12 03:32 JST</li>
+      <li>Updated: 2026-12-12 03:32 JST</li>
+      <li>Authors: Chang Meng, Xiangfei Hu, Yuyang Ye, Nirvana Meratnia</li>
+      <li>Categories: cs.AR, cs.LG</li>
+      <li>Score: 12.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、Transformerアクセラレータで近似乗算器（AxM）を用いる際に生じる誤差を、再学習なしで補償するTAMEを提案する。各GEMMに対してスケールとバイアスを導入し、小規模なキャリブレーション集合から正則化付きの閉形式回帰で推定することで、勾配計算や重み更新を行わずに精度低下を抑える。</p>
+      <p><strong>新規性</strong> Transformerにおける整数AxM向けとして初の訓練不要な誤差補償法であり、特に大規模LLMへの整数AxM適用を可能にした点が新規である。</p>
+      <p><strong>Tags:</strong> Transformer, Approximate Multiplier, Error Compensation, Training-Free, LLM</p>
+      <p><strong>Abstract</strong> Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.</p>
+      <hr />
+    </article>
+  </main>
+</body>
+</html>
