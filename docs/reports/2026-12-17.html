@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>arXiv Daily Digest - 2026-12-17 | arxiv-watcher</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="site-home" href="../index.html">arxiv-watcher reports</a>
+      <p class="site-subtitle">Daily arXiv digests published from GitHub Actions</p>
+    </header>
+
+    <section class="hero hero-compact">
+      <div>
+        <p class="eyebrow">Daily Report</p>
+        <h1>arXiv Daily Digest - 2026-12-17</h1>
+        <p class="hero-copy">Generated at 2026-12-17 12:12 JST. Run ID: <code>da67f548-74dc-4b95-9561-6a22d06bd025</code></p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Queries</span>
+          <strong>1</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Matched Papers</span>
+          <strong>10</strong>
+        </div>
+      </div>
+    </section>
+
+    <article class="report-card markdown-body">
+      <h1>arXiv Daily Digest - 2026-12-17</h1>
+      <p>Generated at: 2026-12-17 12:12 JST Run ID: da67f548-74dc-4b95-9561-6a22d06bd025</p>
+      <h2>Summary</h2>
+      <ul>
+      <li>Queries executed: 1</li>
+      <li>New matched papers: 10</li>
+      </ul>
+      <h2>Query: llm_math</h2>
+      <h3>1. Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26359">2612.26359</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26359.pdf">link</a></li>
+      <li>Published: 2026-12-16 19:59 JST</li>
+      <li>Updated: 2026-12-16 19:59 JST</li>
+      <li>Authors: Jiří Kubalík, Erik Derner, Naďa Fučelová, Robert Babuška</li>
+      <li>Categories: cs.NE, cs.AI, cs.LG</li>
+      <li>Score: 28.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='large language model' (+15.0)</li>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 遺伝的プログラミングによる記号回帰に対して、LLMを親選択・変異・生存選択の補助として周期的に組み込むSEERを提案し、低コストなGPT-4.1 miniが探索をどの程度改善できるかを検証している。実験では、LLMによる交叉・変異が検証フロントの改善に最も一貫して寄与し、問題によっては成功領域への到達を早める一方、全ての問題で有効とは限らなかった。</p>
+      <p><strong>新規性</strong> 進化的探索の各操作を固定せず、LLMを意味的ガイドとして親選択・変異・生存に差し込む枠組みSEERを提案し、操作ごとの性能とトークンコストを比較した点が新しい。</p>
+      <p><strong>Tags:</strong> symbolic regression, genetic programming, large language models, evolutionary computation, optimization</p>
+      <p><strong>Abstract</strong> Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this search informed and dynamic. We investigate how much a low-cost, lightweight LLM can contribute when GP performs the search, which operations benefit most from its assistance, and at what token cost. To this end, we introduce SEER (Semantic Evolutionary Equation Regression), which delegates parent selection, variation, or survival to GPT-4.1 mini every fourth generation. We evaluate SEER on a synthetic parallel-resistor law and noisy laboratory data from a fermenter and a disc rotating under dry friction. In matched GP-run snapshots, LLM crossover/mutation gives the most consistent improvement to the validation front. In complete runs, it also enters the success region more often and earlier than GP on the friction problem, as does analysis-based generation on the resistor problem. No LLM configuration does so on the fermenter problem. Among runs that enter the region, a lower best test RMSE than GP appears only once, for analysis-based generation on the friction problem. The mechanisms also differ in cost: analysis-based generation has the lowest median input-token use per run, while LLM survival has the lowest recorded API charge.</p>
+      <hr />
+      <h3>2. Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26220">2612.26220</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26220.pdf">link</a></li>
+      <li>Published: 2026-12-16 18:35 JST</li>
+      <li>Updated: 2026-12-16 18:35 JST</li>
+      <li>Authors: Zhi Zheng, Wei Liu, Wee Sun Lee</li>
+      <li>Categories: cs.LG, cs.AI</li>
+      <li>Score: 22.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、潜在推論LLMが連続的な隠れ状態を用いることで性能を得ているという見方を検証し、VQ介入により入力ごとの潜在状態の変化がなくなっても精度がほぼ維持されることを示した。さらに、コードブックは各位置で単一ベクトルに崩壊しやすく、精度は連続表現とほぼ同等のまま保たれた。</p>
+      <p><strong>新規性</strong> 潜在推論の性能が、推論時の入力依存的な連続トークン伝達ではなく、学習時のlatent rolloutに主に支えられていることを実証し、崩壊済みチェックポイント向けの高速推論法Q-Latentを提案した。</p>
+      <p><strong>Tags:</strong> latent reasoning, vector quantization, large language models, inference acceleration</p>
+      <p><strong>Abstract</strong> Latent reasoning methods replace explicit chain-of-thought with continuous hidden states, motivated by the view that continuous latent tokens are a richer medium for reasoning than discrete tokens. We test whether current methods take advantage of this continuity, i.e., whether their accuracy depends on input-dependent variation of the communicated latent states. Using vector quantization (VQ) as an intervention on CODI, Coconut, and their SIM-CoT-supervised variants, we force each latent state through a small position-specific codebook under otherwise matched training. Our main finding is that latent reasoning keeps its accuracy even when this interface collapses: the codebooks rapidly collapse to a single active vector per position, so every input receives the same latent tokens, yet the quantized models retain most of the accuracy of their continuous counterparts (41.56 vs. 41.94 average accuracy for CODI on Llama-3.2-1B, and within 0.7 points on three other backbones). Collapse survives standard anti-collapse remedies, and larger codebooks bring no monotonic benefit. Controls indicate that latent rollout matters during training rather than as an input-dependent channel at inference. The finding yields a faster inference method, Q-Latent: for checkpoints with verified collapse, the learned states are injected as a deterministic prefix instead of being rolled out recurrently, reproducing rollout accuracy exactly while reducing end-to-end time to $0.67\times$ on Llama-3.2-1B. Our claims are limited to the tested objectives, six latent slots, and backbones of up to 3B parameters.</p>
+      <hr />
+      <h3>3. Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26234">2612.26234</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26234.pdf">link</a></li>
+      <li>Published: 2026-12-16 18:42 JST</li>
+      <li>Updated: 2026-12-16 18:42 JST</li>
+      <li>Authors: Luis Sobrecueva Menendez</li>
+      <li>Categories: cs.LG, cs.AI, cs.CL</li>
+      <li>Score: 17.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 重み空間プログラミング（WSP）が、LLMの事前知識とデータセットの記憶のどちらに依存しているかを、学習カットオフ後に記録された9つの二値分類タスクで検証した。名前付きデータでは匿名化データよりROC AUCが一貫して高く、負の対照は偶然水準にとどまったため、説明文に含まれる知識が有効であることが示された。さらに、WSPはTabPFN v2と同程度だが、LLMが直接予測する方法や他の簡便な代替法の方が同等以上の性能を示した。</p>
+      <p><strong>新規性</strong> 学習カットオフ後のタブularデータを用いて、WSPにおける性能向上が記憶ではなく説明文由来の知識によることを実験的に切り分けた点が新しい。</p>
+      <p><strong>Tags:</strong> weight-space programming, tabular data, large language models, post-cutoff evaluation, binary classification</p>
+      <p><strong>Abstract</strong> In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the dataset. We test WSP on 9 binary classification tasks built from data recorded after the model's training cutoff (July-November 2026), each in a named version and in a blind version with scrambled, anonymous columns, plus a negative control. With 32 training rows, Claude Opus 5.5 writes networks whose ROC AUC is 0.046 higher with names than without, on 8/9 tasks (Wilcoxon p = 0.008; 0.086 after Holm correction over all 14 comparisons we report). Two other ways of using the same LLM show the same gain from names, and the negative control stays at chance: the knowledge carried by the description helps even when memorisation is impossible. The written networks are level with TabPFN v2. The same LLM predicting the test rows directly does better, on 9/9 tasks (+0.043 AUC). Two simpler designs that also keep the LLM out of inference are level with WSP: LLM-written rules weighed by a logistic regression (FeatLLM-style, -0.004) and a logistic regression trained on 200 rows labelled by the LLM (+0.006), both at or below WSP's cost. On this evidence, hand-written weights are a sound but not a superior way to compile an LLM's knowledge into a small offline model. Code, data, every written network and all agent transcripts are released.</p>
+      <hr />
+      <h3>4. Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26367">2612.26367</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26367.pdf">link</a></li>
+      <li>Published: 2026-12-16 20:06 JST</li>
+      <li>Updated: 2026-12-16 20:06 JST</li>
+      <li>Authors: Maximilian Leutschafft, Angela Dai</li>
+      <li>Categories: cs.AI</li>
+      <li>Score: 17.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、LLMエージェントが実際に製造可能で機能する機械設計を行えるかを評価するため、参照解なしで判定できるベンチマークWatchYourSTEPを提案する。20件の設計課題に対し、機械設計文献と標準に基づく44の検査で、機能面だけでなく設計ルールの遵守も評価する。</p>
+      <p><strong>新規性</strong> 参照解やAI判定を使わず、機械設計の実現可能性を44項目で検証する新しいベンチマークを導入した点が新規である。</p>
+      <p><strong>Tags:</strong> LLM agents, mechanical design, benchmark, 3D geometry, manufacturing feasibility</p>
+      <p><strong>Abstract</strong> LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.</p>
+      <hr />
+      <h3>5. Modality-Depth Routing for Visual Reasoning in VLM Post-Training</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26203">2612.26203</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26203.pdf">link</a></li>
+      <li>Published: 2026-12-16 18:19 JST</li>
+      <li>Updated: 2026-12-16 18:19 JST</li>
+      <li>Authors: Yiming Ren, Yiran Xu, Chufan Shi, Yu Qiao, Junjie Wang, Yujiu Yang</li>
+      <li>Categories: cs.CV, cs.CL</li>
+      <li>Score: 16.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>summary matched keyword='alignment' (+3.0)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、VLMの推論性能向上に必要な信号が、特別なCoTデータではなく一般的な視覚指示データの中にも存在すると考え、後学習時の構造を変えることでそれを引き出せるかを検証した。標準的なSFTでは視覚・テキスト表現が深層で強く結合し、入力ごとの深さ配分ができないことを示したうえで、モダリティ別のクエリ投影と学習可能な深さ残差を持つMDAを提案した。</p>
+      <p><strong>新規性</strong> モダリティごとに異なる深さ経路へ入力を振り分ける軽量な側路MDAを導入し、追加パラメータ0.05%で推論性能を改善しつつ知覚性能をほぼ維持した点が新規である。</p>
+      <p><strong>Tags:</strong> vision-language model, visual reasoning, post-training, routing, multimodal learning</p>
+      <p><strong>Abstract</strong> The prevailing route to stronger visual reasoning in vision-language models (VLMs) builds costly Chain-of-Thought corpora or curated step-by-step rationales, concentrating progress in well-resourced industry labs. We ask whether the reasoning signal already present in generic visual instruction data can instead be unlocked through a structural change to the post-training interface itself. At fixed data and capacity, standard supervised fine-tuning (SFT) on a generic instruction mixture partially improves reasoning but homogenizes the modality-depth pathways through which reasoning and perception inputs flow. We isolate two coupled patterns. First, visual and textual representations couple at the deepest layer: cross-modal Centered Kernel Alignment (CKA) rises by roughly 12% over the frozen baseline. Second, perception and reasoning inputs are routed through similar late-depth profiles, leaving no mechanism for per-input depth allocation. We propose Modality-Depth Attention (MDA), a lightweight side pathway that adds modality-specific query projections and a sigmoid-gated learnable depth residual. Under a matched protocol on Qwen3-VL-2B, MDA improves the reasoning average over SFT by +3.9 and keeps perception almost intact, at 0.05% extra parameters. Multiple mechanistic probes converge on the same routing account. The gains extend to Qwen3-VL-8B and transfer to LLaVA-OneVision-7B, suggesting that modality-depth routing may be a general lever for unlocking reasoning from generic instruction data without compromising perception.</p>
+      <hr />
+      <h3>6. Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26162">2612.26162</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26162.pdf">link</a></li>
+      <li>Published: 2026-12-16 17:47 JST</li>
+      <li>Updated: 2026-12-16 17:47 JST</li>
+      <li>Authors: Hui Zeng, Xinran Wei, Wenxuan Hou, Zixiang Wei, Xuwen Xiang, Hui Li, Tianyang Zheng, Fusong Ju, Huanhuan Xia, Pengfei Yang</li>
+      <li>Categories: cs.CL</li>
+      <li>Score: 15.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> Ocyroeは、長文・長ホライズン生成における木構造ベースのspeculative decodingの速度低下要因として、ドラフトの確率較正不足と検証時のマスク付き注意計算のコスト増大を指摘し、両者を同時に改善する枠組みを提案する。訓練では全軌道に対するソフト目標分布からドラフト木モデルを蒸留し、検証ではprefixとsuffixに分けた注意計算をlog-sum-expで統合することで、長い文脈でも高速化を維持する。</p>
+      <p><strong>新規性</strong> ドラフト木の学習と検証の両方を対象に、確率較正の改善とマスク計算の局所化を組み合わせて長ホライズン生成のボトルネックを解消した点。</p>
+      <p><strong>Tags:</strong> speculative decoding, large language models, long-context generation, tree attention, draft tree</p>
+      <p><strong>Abstract</strong> Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel. However, in long-horizon generation with large contexts and extended outputs, draft trees lose speedup to two bottlenecks: uncalibrated drafts discard likely continuations under finite tree budgets, while unified masked verification inflates latency with context length and concurrency. In this paper, we introduce Ocyroe, a framework that addresses both bottlenecks across draft-tree training and verification. For training, Ocyroe distills draft-tree models from soft target distributions over full trajectories, supervising both candidate token selection and path-conditional branch scoring so draft probabilities stay calibrated throughout long generations. For verification, Ocyroe decomposes tree attention into an unmasked prefix pass and a masked suffix pass combined via log-sum-exp merging, confining the tree mask to the compact draft tree rather than the full context. Across Qwen3-4B, 8B, and 14B on reasoning, coding, and agent benchmarks in thinking mode, Ocyroe consistently achieves the highest acceptance length and delivers up to 4.19x lossless speedup over autoregressive decoding, with strong gains in long-context and concurrent serving. Code is available at https://github.com/hzeng2000/Ocyroe.</p>
+      <hr />
+      <h3>7. Optimizing RAG Performance through Regime-Dependent Causal Modeling</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26285">2612.26285</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26285.pdf">link</a></li>
+      <li>Published: 2026-12-16 19:13 JST</li>
+      <li>Updated: 2026-12-16 19:13 JST</li>
+      <li>Authors: Wioletta Stobieniecka, Łukasz Wolański, Zmnako Awrahman, Bartosz Wieciech, Marcin Czelej, Victor Hugo Jaramillo Velasquez</li>
+      <li>Categories: cs.LG</li>
+      <li>Score: 14.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、RAGシステムの構成要素（チャンク分割、埋め込み、検索、再ランキング、生成モデルなど）が性能に与える影響を、レジーム依存の因果モデルとして分析する枠組みを提案する。COVID-QAベンチマーク上で315通りのRAG構成を評価し、構成ごとに効果が大きく異なることを示した。</p>
+      <p><strong>新規性</strong> RAGパイプラインを構造的因果モデルとして表現し、離散的な設計選択と連続ハイパーパラメータをレジーム依存で扱うことで、介入・反実仮想に基づく構成最適化を可能にした点が新規である。</p>
+      <p><strong>Tags:</strong> RAG, 因果推論, 構成最適化, 反実仮想分析, 大規模言語モデル</p>
+      <p><strong>Abstract</strong> Retrieval-Augmented Generation (RAG) systems combine information retrieval with large language models to improve grounding, factual consistency, and domain adaptation. In practice, RAG performance depends on a heterogeneous set of interacting design choices, including chunking strategy, embedding models, retrieval methods, reranking, and generator selection, making configuration optimization costly and difficult to interpret. We propose a regime-dependent causal modeling framework for analyzing how RAG configurations affect downstream performance. The framework represents the RAG pipeline as a Structural Causal Model, in which discrete architectural choices define operational regimes and continuous hyperparameters act conditionally within those regimes. To estimate the performance mechanism, we employ an interaction-aware generalized additive model that captures nonlinear and regime-dependent effects while supporting interventional and counterfactual reasoning over structurally valid configuration changes. Using 315 experimentally generated RAG configurations evaluated on the COVID-QA benchmark, we demonstrate that estimated performance effects are highly configuration-dependent. Counterfactual analysis of the top-7 retained alternatives per configuration identifies language model selection, chunking strategy, and retrieval strategy as the main sources of estimated improvement potential. Language model modifications exhibit the largest average counterfactual gains, while chunking modifications provide broadly applicable improvement opportunities. Retrieval strategy exhibits substantial effect heterogeneity, whereas retrieval depth offers more moderate improvements and reranker selection shows comparatively limited benefits. These findings demonstrate how regime-aware causal modeling can identify promising configuration changes and support configuration-specific RAG optimization.</p>
+      <hr />
+      <h3>8. Resource-Compatible Elision of Speculative Value Construction for Semantic JSON Decoding</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26115">2612.26115</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26115.pdf">link</a></li>
+      <li>Published: 2026-12-16 17:09 JST</li>
+      <li>Updated: 2026-12-16 17:09 JST</li>
+      <li>Authors: Qibai Chen, Haoting Qiu, Mengxiao Qian</li>
+      <li>Categories: cs.SE, cs.CL</li>
+      <li>Score: 13.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> LLMのJSON生成における制約エンジンでは、候補トークンの検査時に一時的な値構築と巻き戻しが発生し、不要な計算が生じることがあります。本研究は、値構築とそのundoを安全に省略できる条件を判定する手法を提案し、JSONの構造・意味制約の判定結果とリソース制限の挙動を保ったまま高速化します。</p>
+      <p><strong>新規性</strong> 一時的な値構築と巻き戻しを、制約判定の正しさを保ちながら省略できる点を見極めることで、既存の制約エンジンを加速する手法を示したことです。</p>
+      <p><strong>Tags:</strong> LLM, JSON生成, 制約エンジン, 高速化, semantic decoding</p>
+      <p><strong>Abstract</strong> Large language models (LLMs) are widely used to generate JSON outputs for downstream applications. Constraint engines check candidate tokens during generation to ensure that the JSON output satisfies structural and semantic requirements. These checks can temporarily construct partial values and then undo the changes, even when a candidate cannot complete a value or trigger a semantic event. We propose a method that accelerates candidate-token checks by identifying when temporary value construction and its associated undo work can be safely skipped. The method preserves the engine's constraint decisions and resource-limit behavior. We implement and evaluate our method in two constraint engines, MaskForge and OC-Sidememory. On 24 preselected configuration fields from 12 repositories, the method achieves geometric mean speedups of 2.34-3.76 times in processing fixed, complete JSON output sequences. Comparisons use the fastest warmed traversal baseline, selected per instance from implementations without our optimization. With Qwen2.5-Coder-3B-Instruct, our method speeds up full requests by 1.16$\times$ on CPU compared with native MaskForge. When GPU (Metal) inference runs concurrently with constraint checking, speedups are 1.24$\times$ for single requests and 1.32$\times$ for batches of four requests. All 1,025 paired generations produce identical token sequences and output bytes. Capture and imported-membership tasks extend the measured gains to additional runtime semantic relations.</p>
+      <hr />
+      <h3>9. VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26190">2612.26190</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26190.pdf">link</a></li>
+      <li>Published: 2026-12-16 18:10 JST</li>
+      <li>Updated: 2026-12-16 18:10 JST</li>
+      <li>Authors: Seohyun Lee, Dohwan Ko, Jihwan Park, Jinyoung Park, Sihyeon Kim, Joonmyung Choi, Jaewon Chu, Heera Kim, Noo-ri Kim, Minho Kim, Hyunwoo J. Kim</li>
+      <li>Categories: cs.CV, cs.AI</li>
+      <li>Score: 12.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> VideoFoundryは、YouTubeからの動画収集と注釈生成を同時に自動化する自己進化型のエージェント的データエンジンであり、対象ベンチマークに適した学習データを人手を最小限にして構築する。収集側はベンチマーク記述と検証器のフィードバックに基づいて検索クエリを反復改善し、注釈側はターゲットVideoLLMの性能評価に応じて注釈方針を更新する。6つのベンチマークでの実験では、固定方針や事前収集動画に依存する手法より性能を改善し、人手注釈より10.9%高性能で、10.3倍安価かつ6.9倍高速だった。</p>
+      <p><strong>新規性</strong> 動画収集と注釈を別々に固定的に行うのではなく、ターゲットVideoLLMの性能フィードバックを用いて両者を反復的に自己改善する点が新しい。</p>
+      <p><strong>Tags:</strong> VideoLLM, data engine, agentic pipeline, video annotation, self-evolving</p>
+      <p><strong>Abstract</strong> Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.</p>
+      <hr />
+      <h3>10. Why LLM Routing Is Hard</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.26120">2612.26120</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.26120.pdf">link</a></li>
+      <li>Published: 2026-12-16 17:14 JST</li>
+      <li>Updated: 2026-12-16 17:14 JST</li>
+      <li>Authors: Lucas Fievet</li>
+      <li>Categories: cs.LG</li>
+      <li>Score: 10.50</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、言語モデル間のルーティングが一見単純に見えても、評価ノイズや有限な評価予算、入力からタスクを識別する難しさによって難しくなることを、SWE-bench Verified、Terminal-Bench 2.0、SuperGPQAでの反復評価を通じて示す。特に、見かけの専門化が真の利得を過大評価しうること、モデル追加が必ずしも有利でないこと、そしてテキストのみのルーターが静的選択を上回れない場合があることを報告する。</p>
+      <p><strong>新規性</strong> ノイズ補正された専門化指標、有限予算下での評価配分の分析、そして観測可能なタスク情報に基づくルーティング可能性の限界を体系的に定式化した点が新しい。</p>
+      <p><strong>Tags:</strong> LLM routing, model selection, evaluation noise, specialization, benchmark</p>
+      <p><strong>Abstract</strong> Learning to route between language models seems straightforward: evaluate their capabilities, identify their strengths, and train a router. We study three statistical barriers through repeated evaluations on SWE-bench Verified, Terminal-Bench 2.0 and SuperGPQA. Apparent specialization. Two identical models with a 50% success probability, evaluated independently ten times per model and task, exhibit 8.81 percentage points of expected apparent routing gain despite having no genuine routing advantage. We introduce noise-corrected specialization measures. On coding benchmarks, these estimates are closer to fresh estimates, and independently scored gains are much smaller than naive estimates suggest. Identifiable specialization. Adding models can hurt routing under a finite evaluation budget, and the hardest comparisons are often the least consequential. We derive evaluation allocations that prioritize minimizing routing regret. Adaptive allocation yields only modest improvements over uniform sampling in our coding experiments. Learnable specialization. Knowing task winners does not guarantee that they can be predicted from incoming requests. We characterize the limits imposed by observable task information. None of four text-based routers outperforms static selection on 58 held-out tasks, despite positive same-task gains. Our production model shows how imperfect task recognition reduces recoverable gain and increases data requirements. Estimated same-task cost savings at comparable observed quality vary substantially across benchmarks. For coding agents, these findings motivate complementing request context with task context to make consequential model differences more recognizable.</p>
+      <hr />
+    </article>
+  </main>
+</body>
+</html>
