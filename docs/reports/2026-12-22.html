@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>arXiv Daily Digest - 2026-12-22 | arxiv-watcher</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="site-home" href="../index.html">arxiv-watcher reports</a>
+      <p class="site-subtitle">Daily arXiv digests published from GitHub Actions</p>
+    </header>
+
+    <section class="hero hero-compact">
+      <div>
+        <p class="eyebrow">Daily Report</p>
+        <h1>arXiv Daily Digest - 2026-12-22</h1>
+        <p class="hero-copy">Generated at 2026-12-22 12:51 JST. Run ID: <code>2a90ab35-55c2-4795-bb88-1ed3d995bbf8</code></p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Queries</span>
+          <strong>1</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Matched Papers</span>
+          <strong>9</strong>
+        </div>
+      </div>
+    </section>
+
+    <article class="report-card markdown-body">
+      <h1>arXiv Daily Digest - 2026-12-22</h1>
+      <p>Generated at: 2026-12-22 12:51 JST Run ID: 2a90ab35-55c2-4795-bb88-1ed3d995bbf8</p>
+      <h2>Summary</h2>
+      <ul>
+      <li>Queries executed: 1</li>
+      <li>New matched papers: 9</li>
+      </ul>
+      <h2>Query: llm_math</h2>
+      <h3>1. Sniffing Large Language Models Over the Air</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32380">2612.32380</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32380.pdf">link</a></li>
+      <li>Published: 2026-12-20 01:33 JST</li>
+      <li>Updated: 2026-12-20 01:33 JST</li>
+      <li>Authors: Yong Huang, Shubao Sun, Xiaohan Hao, Zifan Peng, Chao Lin</li>
+      <li>Categories: cs.CR, cs.AI</li>
+      <li>Score: 27.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='large language model' (+15.0)</li>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、暗号化された802.11フレームからLLMの利用有無、モデル/プロバイダ、さらにタスクカテゴリを推定する受動攻撃TokenSnifferを提案する。著者らは、各LLMサービスの応答チャンク化方針と送信間隔がフレーム長と到着時間に残る指紋になることを示し、LightGBMと時系列エンコーダを用いて分類を行う。70,884件のセッションで評価し、LLM利用検出とデプロイメント分類で高い性能、タスク認識でも一定の精度を達成した。</p>
+      <p><strong>新規性</strong> 暗号化されたWi‑Fiフレームだけを用いて、LLM利用検出・モデル/プロバイダ識別・タスク認識を同時に行う受動攻撃を提案した点が新しい。</p>
+      <p><strong>Tags:</strong> LLM, サイドチャネル攻撃, Wi-Fi, 暗号化通信, 機械学習</p>
+      <p><strong>Abstract</strong> Recent works show that packet sizes and timing can reveal parts of a large language model (LLM) response or the topic of a conversation, even when the traffic is encrypted. Existing attacks operate on IP packets, on TLS records, or on the per-token timing of a stream. We propose TokenSniffer, a passive attack that detects LLM usage, identifies the model and the provider, and recognizes the task category from encrypted 802.11 frames, without access to the user's device or to the Wi-Fi credentials. Through theoretical and experimental analysis, we find that each LLM service imprints its response-chunking policy on frame length and its sending pacing on frame inter-arrival time; both fingerprints survive MAC-layer encryption and vary with the model, provider, and the task. TokenSniffer first employs LightGBM to distinguish LLM traffic from ordinary applications. It then uses a multi-scale gated temporal encoder with masked attention pooling to identify the model and provider, which we call the deployment, and sends each detected LLM sample to the task recognizer trained for that deployment. We augment the training samples of each task recognizer and train them with a combined cross-entropy and weighted supervised contrastive loss. We train TokenSniffer on 70,884 LLM sessions covering nine model deployments. The LLM usage detector and the deployment classifier achieve macro-F1 scores of 95.15% and 89.05%, and task recognition reaches 62.68%. TokenSniffer is resilient to many practical impact factors. Finally, potential countermeasures are proposed to mitigate this new attack.</p>
+      <hr />
+      <h3>2. Learning to Scale at Test Time: RL from LLM Feedback Loops</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32382">2612.32382</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32382.pdf">link</a></li>
+      <li>Published: 2026-12-20 01:34 JST</li>
+      <li>Updated: 2026-12-20 01:34 JST</li>
+      <li>Authors: Hong Lu, Tinghong Chen, Jiazheng Li, Shusheng Xu, Tongkai Yang, Hongzhou Lin, Jingzhao Zhang</li>
+      <li>Categories: cs.LG, cs.AI</li>
+      <li>Score: 22.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> テスト時スケーリングによる推論性能向上を目的に、LLMの解答とフィードバックの反復ループから得られるオフライン軌跡を用いたRL学習を検討している。6K件の数学問題から200K件の軌跡を構築し、解答の多様性やループ回数がRLコンテキストの有用性に与える影響を分析したうえで、単一の解答-フィードバック対でも多分岐集約へ転移可能であることを示した。</p>
+      <p><strong>新規性</strong> 最新の修正版から精度と多様性の条件を満たす軌跡を選別して学習に用いることで、追加の教師あり微調整なしにQwen3.5-4Bを高精度化し、テスト時スケーリングで既存手法を上回る性能を達成した点が新しい。</p>
+      <p><strong>Tags:</strong> test-time scaling, reinforcement learning, large language models, math reasoning, offline trajectories</p>
+      <p><strong>Abstract</strong> Test-time scaling improves large language model reasoning by allowing models to explore, revise, and aggregate multiple attempts. Reinforcement learning (RL) offers a way to develop these capabilities, but training on extensive interaction trajectories can be costly, and the value of different training data remains poorly understood. In this work, we investigate how to select useful RL contexts and learn from offline solution attempts and feedback. We construct a dataset of 200K offline trajectories by iteratively generating solutions and feedback for 6K mathematics problems. Through extensive post-training experiments on this dataset, we identify how solution diversity and loop count affect the usefulness of RL contexts, and show that training on a single solution-feedback pair transfers effectively to multi-branch aggregation at inference. To put these findings into practice, we select trajectories from the latest revision round that satisfy accuracy and diversity constraints for each problem. Using these selected data, we train Qwen3.5-4B without additional supervised fine-tuning, achieving 82.5\% accuracy on IMO-AnswerBench with test-time scaling, surpassing DeepSeek-Math-V2 (75.8\%) and Gemini Deep Think (IMO Gold, 80.0\%). Our trained Qwen3-4B model also matches QED-Nano's accuracy with approximately half the inference compute.</p>
+      <hr />
+      <h3>3. Coconut Tree: Adaptive Branching for Continuous Latent Reasoning</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32386">2612.32386</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32386.pdf">link</a></li>
+      <li>Published: 2026-12-20 01:39 JST</li>
+      <li>Updated: 2026-12-20 01:39 JST</li>
+      <li>Authors: Benjamin Patrick Evans, Sumitra Ganesh, Leo Ardon</li>
+      <li>Categories: cs.AI, cs.CL, cs.LG</li>
+      <li>Score: 16.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 連続潜在推論では、言語化された中間手順の代わりに隠れ状態で推論を行うが、単一の分岐で複数の推論経路を損なわずに保持するには、将来の結果に影響する差異を保存する必要がある。本研究は、別々の潜在軌跡を維持しつつ推論幅を推論時に自動調整する COCONUT Tree を提案し、24の設定で共有状態の制御よりもカバレッジを改善した。</p>
+      <p><strong>新規性</strong> 出力トークン分布から導いた衝突確率に基づき、学習や較正なしで最大分岐幅のみを用いる停止規則を構成し、各問題に対して探索すべき潜在推論経路数を自動決定できる点が新しい。</p>
+      <p><strong>Tags:</strong> continuous latent reasoning, adaptive branching, beam search, inference-time optimization, latent trajectories</p>
+      <p><strong>Abstract</strong> Continuous latent reasoning replaces verbalized intermediate steps with hidden-state computation. This latent representation allows implicit representation of multiple reasoning chains in a single branch. We show that a single branch can serve as a lossless implicit beam only if its state preserves the distinctions between beams that require different futures. Motivated by the need to preserve distinctions that can affect future outcomes, we introduce COCONUT Tree, a framework that maintains separate latent trajectories and adjusts reasoning width at inference. Across COCONUT, CODI, and COLAR, distinct initial proposals improve coverage over an equal-compute shared-state control in all 24 evaluated settings. To allocate reasoning width, COCONUT Tree uses collision probabilities derived from the model's output-token distribution. A tight universal bound yields a stopping rule that exactly optimizes a penalised local coverage surrogate, whose only hyperparameter is a maximum branching width $B_{\max}$, without training or calibration. At fixed path counts, the stopping rule yields larger gains per added path than matched random allocation. The adaptive allocation consistently improves over the compute-matched fixed-width frontier. Live inference measurements on COCONUT show that adaptive branching reduces wall-clock time by 13.6-60.0% and estimated dense-model FLOPs by 50.3-84.1% relative to fixed width $B=8$. The framework requires only separately continuable latent states and output-token probabilities. Thus, for each problem, COCONUT Tree automatically determines how many latent reasoning paths to explore.</p>
+      <hr />
+      <h3>4. Lifted Goal-Directed Causal Reasoning over Relational Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32433">2612.32433</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32433.pdf">link</a></li>
+      <li>Published: 2026-12-20 02:31 JST</li>
+      <li>Updated: 2026-12-20 02:31 JST</li>
+      <li>Authors: Malte Luttermann, Marcel Gehrke, Ralf Möller</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 14.75</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、関係的因果モデルにおいて、目標を達成するためにどの介入を選ぶべきかを問う「goal-directed causal queries」を提案する。交換可能な個体では治療人数だけが重要になることを利用し、介入集合の探索を高次元の組合せ探索から1次元のカウント探索へと縮約する。さらに、「誰を治療するか」「何人治療するか」「コスト最小の介入集合」「上位k個の代替案」の4種類のクエリを効率的に解くアルゴリズムを示す。</p>
+      <p><strong>新規性</strong> lifted causal inference を用いて、目標達成のための介入集合探索を個体数のカウント問題に落とし込み、指数的探索を大幅に削減した点が新規である。</p>
+      <p><strong>Tags:</strong> 因果推論, 関係的モデル, 介入選択, lifted inference, 目標指向推論</p>
+      <p><strong>Abstract</strong> An agent reasoning about how to reach a given goal should be able not only to predict the effect of a fixed intervention (i.e., action) but also to decide which interventions to perform in order to bring about a desired outcome. We introduce goal-directed causal queries over relational causal models, which ask for a (minimal or cost-minimal) set of actions that achieves a goal such as raising the probability of a target event above a threshold. Building on lifted causal inference in parametric causal factor graphs, we show that lifting collapses an otherwise exponential search over action sets: For exchangeable individuals only the number of treated individuals matters, so the search reduces to a one-dimensional count. We formalise four goal-directed query types: "Whom to treat", "how many", cost-minimal action sets, and top-k alternatives and give a lifted algorithm answering them efficiently. The resulting action sets are inherently explainable as every computed action set is justified by the underlying causal structure of the model. Our experiments show that the lifted search needs at most 27 causal inference calls on every instance with up to 100 candidate individuals, whereas the number of calls of a propositional search already exceeds 5400 for 14 candidate individuals.</p>
+      <hr />
+      <h3>5. Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32523">2612.32523</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32523.pdf">link</a></li>
+      <li>Published: 2026-12-20 04:19 JST</li>
+      <li>Updated: 2026-12-20 04:19 JST</li>
+      <li>Authors: Jinghao Wen, Ruixuan Wang, Xianglong Yu, Xun Jiao</li>
+      <li>Categories: cs.LG, cs.AR</li>
+      <li>Score: 14.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> Microscaling（MX）データ形式で量子化したDNNに対するソフトエラー耐性を評価するため、MXEIという故障注入フレームワークを提案し、6種類のMX形式と21モデルに対して大規模なビット反転実験を行った。結果として、ソフトエラー耐性は数値形式に強く依存し、特にMXFP6とMXINT8は従来のFP16/BF16/FP8より高い耐性を示す一方、MXFP8はビットエラー率の増加で大きく劣化しうることが分かった。</p>
+      <p><strong>新規性</strong> MX量子化モデルに対するソフトエラー評価フレームワークMXEIを提案し、数値形式が耐性に与える影響を体系的に比較した点が新規である。</p>
+      <p><strong>Tags:</strong> quantized DNN, soft error, fault injection, microscaling, resilience</p>
+      <p><strong>Abstract</strong> Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors on MX-quantized models. In this paper, we present MXEI, a soft error evaluation framework that enables systematic fault injection and resilience analysis for DNN models quantized with MX data formats. Using MXEI, we conduct large-scale bit flip fault injection experiments across six MX formats and twenty-one models spanning image classification, semantic segmentation, object detection, natural language understanding, and large language model workloads. Our results show that soft error resilience is strongly dependent on the numerical format. While MXFP8 can exhibit substantial degradation under increasing bit error rates, MXFP6 and MXINT8 consistently provide significantly stronger resilience than conventional FP16, BF16, and FP8 formats while maintaining competitive error-free performance. We further observe that numerical format has a stronger impact on resilience than model scale for the evaluated LLMs, and that component-level sensitivity becomes pronounced under vulnerable formats such as MXFP8. These findings demonstrate that numerical format selection is an important design dimension for jointly improving efficiency and reliability in quantized AI systems.</p>
+      <hr />
+      <h3>6. MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32455">2612.32455</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32455.pdf">link</a></li>
+      <li>Published: 2026-12-20 02:54 JST</li>
+      <li>Updated: 2026-12-20 02:54 JST</li>
+      <li>Authors: Jianhan Liao, Fanhu Zeng, Yu Bao, Yikang Li</li>
+      <li>Categories: cs.CL</li>
+      <li>Score: 11.50</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、長文入力を効率よく扱うための context compression において、固定の圧縮率ではなく、入力の情報量に応じて割り当てを変える「information-adaptive context compression」を提案する。具体的には、全体の許容損失に基づく最小十分割り当てを定式化し、Matryoshka tokens と tolerance 条件付きの Elastic Allocator からなる MANTA を実現している。</p>
+      <p><strong>新規性</strong> 圧縮率を推論時の連続的な条件として扱い、各チャンクの情報量に応じて保持トークン数を動的に決める点が新規である。</p>
+      <p><strong>Tags:</strong> context compression, large language models, long context, adaptive allocation, Matryoshka tokens</p>
+      <p><strong>Abstract</strong> Context compression enables large language models to process long inputs more efficiently by encoding the original context into compact, reusable representations. However, most existing methods fix a single compression ratio at training time, while a few support several predefined ratios. Either way, every context of a given length receives the same allocation, regardless of its information content, resulting in inefficient resource utilization. To address this, we introduce information-adaptive context compression: the allocation grows for information-dense contexts and shrinks for redundant ones. We formalize this through a criterion we call the minimal sufficient allocation: the smallest allocation whose excess loss, measured against the full allocation, remains below a global tolerance. We realize this criterion in MANTA, which exposes the compression ratio as a continuous inference-time condition, built from two components: (1) Matryoshka tokens, a compact nested representation of each chunk with valid arbitrary-length prefixes; (2) a lightweight Elastic Allocator, conditioned on the tolerance, that decides how many Matryoshka tokens each chunk retains from the excess loss its content would incur. MANTA consistently outperforms existing context compression methods across different compression ratios, improving average token-F1 by 9.3% relative in domain and 5.4% out of domain over the strongest compression-matched baseline. Further analyses attribute the improvements to information-adaptive compression, where the allocator flexibly distributes Matryoshka tokens based on context content. The code is publicly available at https://github.com/SII-ljh/MANTA.</p>
+      <hr />
+      <h3>7. The Behavioral Fingerprint: A Meta Universal Approximation Theorem</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32444">2612.32444</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32444.pdf">link</a></li>
+      <li>Published: 2026-12-20 02:46 JST</li>
+      <li>Updated: 2026-12-20 02:46 JST</li>
+      <li>Authors: Maximus Powers</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 11.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='alignment' (+3.0)</li>
+      <li>summary matched keyword='mathematical' (+4.5)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、データに対するネットワークの応答を「behavioral fingerprint」として捉え、有限個の共有プローブから異なるアーキテクチャやモダリティのネットワークを共通の重み空間へ整理できる条件を理論的に解析する。さらに、behavioral fingerprint から実行可能な重みを連続的に生成するハイパーネットワークについて、いつその再構成が可能で、いつ不可能かを特徴づけるメタ的な普遍近似定理を示す。</p>
+      <p><strong>新規性</strong> behavioral fingerprint に基づく重み再構成を対象に、ハイパーネットワークの普遍的生成能力と有限個の行動の混合を任意精度で生成する能力が同値であることを示した点が新規である。</p>
+      <p><strong>Tags:</strong> neural networks, hypernetworks, universal approximation, representation learning, theory</p>
+      <p><strong>Abstract</strong> Neural networks learn geometric representations of data. Can this relationship be reversed? Can the activations elicited by data of known structure organize neural networks into a shared weight space across architectures and modalities? In category theory, the Yoneda lemma implies that an object is determined up to isomorphism by the structure of its relationships with all objects in its category. How much of a neural network can similarly be determined by its relationships with a finite set of shared probes? Together, these relationships form a behavioral fingerprint. I characterize when behavioral convergence forces the representational alignment envisioned by the Platonic Representation Hypothesis, and when that shared geometry in turn determines behavior. Classical universal approximation establishes when suitable weights exist for individual functions. I prove a Meta Universal Approximation Theorem characterizing when a hypernetwork can continuously generate executable weights from behavioral fingerprints. Surprisingly, under the stated assumptions, this universal capability is equivalent to the ability to continuously generate weights for arbitrary finite mixtures of behaviors to any accuracy. The resulting bounds characterize the information and architectural constraints governing behavior-based weight reconstruction and editing. They establish when finite observations suffice to reconstruct infinite families of neural networks and when no amount of training data, optimization, or hypernetwork capacity can overcome the limits of reconstruction. These results establish a mathematical framework for determining, before training begins, what can be achieved through behavior-based weight-space learning and what cannot.</p>
+      <hr />
+      <h3>8. Incidence Transformers: Scalable Hypergraph Attention for Relational Reasoning</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32442">2612.32442</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32442.pdf">link</a></li>
+      <li>Published: 2026-12-20 02:42 JST</li>
+      <li>Updated: 2026-12-20 02:42 JST</li>
+      <li>Authors: Gage DeZoort, Andre Frankenthal, Boris Hanin</li>
+      <li>Categories: cs.LG, hep-ex</li>
+      <li>Score: 10.50</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、階層的・高次の関係を持つ問題に対して、関係をハイパーエッジのトークンとして扱う incidence transformer を提案する。トークンの次数をまたいで注意を結合し、入力ハイパーグラフの構造に基づいてマスクすることで、関係推論を明示的に扱う。</p>
+      <p><strong>新規性</strong> CoupledP というパラメータ化により、小規模モデルで一度調整した学習率が、モデル規模を 12M から 177M パラメータまで拡大しても各損失項に対して有効に保たれる点が新規である。</p>
+      <p><strong>Tags:</strong> hypergraph, transformer, attention, relational reasoning, high-energy physics</p>
+      <p><strong>Abstract</strong> Many scientific problems involve hierarchical relationships, but transformers learn relational information only implicitly. We introduce the incidence transformer, which models relationships of any order as hyperedge tokens, updated on equal footing with the entities they relate. Attention is coupled across token orders and masked to the structure of the input hypergraph. We derive CoupledP, a parameterization under which a single learning rate, tuned once on a small model, remains optimal for every loss term as models grow from 12 million to 177 million parameters. With no retuning, incidence transformers achieve a state-of-the-art full-event efficiency of $69.8\%$ on the HyPER benchmark for reconstructing all-hadronic $t\bar{t}$ decays, a combinatorial assignment problem at the Large Hadron Collider. Training on up to four times HyPER's data retains learning rate transfer, removes overfitting, and raises this efficiency to $70.0\%$.</p>
+      <hr />
+      <h3>9. PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.32529">2612.32529</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.32529.pdf">link</a></li>
+      <li>Published: 2026-12-20 04:39 JST</li>
+      <li>Updated: 2026-12-20 04:39 JST</li>
+      <li>Authors: Shubhashis Roy Dipta, Xiaohu Xie, Daniel Bis, Lichao Wang, Benjamin Z. Yao</li>
+      <li>Categories: cs.CL, cs.AI, cs.LG</li>
+      <li>Score: 10.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> データが少ない多段階エージェント学習では、GRPOのようなグループ相対法は全試行失敗時に学習信号が得られないという問題がある。本論文は、教師が失敗した試行の再開ターンを選び、参照解をもとにヒントを生成して再試行させるPATH-GRPOを提案し、更新時にはそのヒントを除去することで評価時と同じ入力条件を保つ。</p>
+      <p><strong>新規性</strong> 多段階エージェントにおいて、ヒントをどのターンに挿入するかを設計変数として扱い、教師選択の再開ターンへの配置とヒントのstrippingを組み合わせた点が新しい。</p>
+      <p><strong>Tags:</strong> reinforcement learning, multi-turn agents, teacher hinting, data-scarce learning, language models</p>
+      <p><strong>Abstract</strong> Training a language-model agent with reinforcement learning (RL) is hard when training tasks are few and most attempts fail. With so few tasks, a supervised warm start before RL has little to learn from. Group-relative methods such as GRPO learn from reward differences within a group of attempts, so a group in which every attempt fails gives no learning signal. Most existing hint methods for such groups study single-turn reasoning, where the hint can only go in the prompt. In a multi-turn agent, a hint can enter at any turn, so where it enters becomes a design choice. We introduce PATH-GRPO (Placement-Aware Teacher Hinting with GRPO). When every attempt fails, a teacher chooses a restart turn, reads the reference solution, and writes an insight that explains how to find the answer. The policy retries from that turn, and we remove the insight before the update (stripping), so that the update sees the same inputs as evaluation, where the policy gets no help. With only 90 AppWorld tasks and 45 TravelPlanner queries, PATH-GRPO improves over GRPO at both 4B and 9B, on AppWorld Test-Challenge scenario goal completion (+13.2 and +9.2 points) and TravelPlanner leaderboard test success (+29.1 and +4.5). Our extensive ablations show that placement matters: on the main metrics, placing the insight at a teacher-chosen restart turn scores higher than placing it in the prompt or at a random turn. For these turn-level retries, both stripping the insight and letting the insight-generator teacher read the reference solution also yield higher scores on these metrics.</p>
+      <hr />
+    </article>
+  </main>
+</body>
+</html>
