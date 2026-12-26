@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>arXiv Daily Digest - 2026-12-26 | arxiv-watcher</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="site-home" href="../index.html">arxiv-watcher reports</a>
+      <p class="site-subtitle">Daily arXiv digests published from GitHub Actions</p>
+    </header>
+
+    <section class="hero hero-compact">
+      <div>
+        <p class="eyebrow">Daily Report</p>
+        <h1>arXiv Daily Digest - 2026-12-26</h1>
+        <p class="hero-copy">Generated at 2026-12-26 11:55 JST. Run ID: <code>4ac79bb3-1cf6-45a9-8bbd-075b9d23539f</code></p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Queries</span>
+          <strong>1</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Matched Papers</span>
+          <strong>13</strong>
+        </div>
+      </div>
+    </section>
+
+    <article class="report-card markdown-body">
+      <h1>arXiv Daily Digest - 2026-12-26</h1>
+      <p>Generated at: 2026-12-26 11:55 JST Run ID: 4ac79bb3-1cf6-45a9-8bbd-075b9d23539f</p>
+      <h2>Summary</h2>
+      <ul>
+      <li>Queries executed: 1</li>
+      <li>New matched papers: 13</li>
+      </ul>
+      <h2>Query: llm_math</h2>
+      <h3>1. Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41432">2612.41432</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41432.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:56 JST</li>
+      <li>Updated: 2026-12-25 03:56 JST</li>
+      <li>Authors: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan</li>
+      <li>Categories: cs.LG, cs.AI, cs.CL</li>
+      <li>Score: 32.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本論文は、LLMにアルゴリズムの各ステップを重み空間に「書き込ませ」、そのブロックをループ実行することで長いアルゴリズム推論を行う「looped weight-space programming」を提案する。Maze-Hardでは、20K重みのwritten transformerがテスト迷路を100%解ける一方、同一アーキテクチャを勾配降下で学習したモデルは0%であり、他の8つのベンチマークでも同様の手法で高性能を示した。</p>
+      <p><strong>新規性</strong> LLMがアルゴリズムをテキストで説明する代わりに、単一ステップを重みに直接書き込み、ループで反復させるという新しい「重み空間プログラミング」を提案した点が新規である。</p>
+      <p><strong>Tags:</strong> large language models, transformers, algorithmic reasoning, weight-space programming, generalization</p>
+      <p><strong>Abstract</strong> Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.</p>
+      <hr />
+      <h3>2. Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41272">2612.41272</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41272.pdf">link</a></li>
+      <li>Published: 2026-12-25 02:09 JST</li>
+      <li>Updated: 2026-12-25 02:09 JST</li>
+      <li>Authors: Guilong Li, Qionghua Liao, Junlin He, Hanyu Sun, Zihan Wan, Wei Ma</li>
+      <li>Categories: cs.LG</li>
+      <li>Score: 25.50</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.LG' (+3.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、都市交通における未観測ノードのゼロショット交通状態推定のために、Semantically-guided Dynamic Metric Learning（SDML）を提案する。LLMで拡張した知識グラフから意味的なノード表現を得て、それを事前知識として動的な距離学習に組み込むことで、時間変化を考慮したノード間類似度を推定する。実世界の交通流・駐車データで既存手法を上回り、推論時にLLMを必要としない軽量設計により低コストかつ高速な推論を実現する。</p>
+      <p><strong>新規性</strong> LLM拡張知識グラフによる意味的事前知識と、時間条件付きの動的メトリック学習を統合し、ゼロショット交通状態推定を実現した点が新しい。</p>
+      <p><strong>Tags:</strong> zero-shot learning, traffic state inference, knowledge graph, metric learning, LLM</p>
+      <p><strong>Abstract</strong> Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.</p>
+      <hr />
+      <h3>3. Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41276">2612.41276</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41276.pdf">link</a></li>
+      <li>Published: 2026-12-25 02:13 JST</li>
+      <li>Updated: 2026-12-25 02:13 JST</li>
+      <li>Authors: Aymen Fakhreddine</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 22.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、LLMエージェントに対する人手監査が、限られた予算の下でどの種類の指示違反に偏って配分されるかを調べた。3つの環境・2つのワーカーモデル・10,800件のラベル付き判断を用い、既存の安価なモニタは互いに補完的な盲点を持ち、集計指標だけでは特定の違反タイプが見落とされることを示した。</p>
+      <p><strong>新規性</strong> モニタスコアに基づく監査が特定の違反タイプを「飢餓化」させる問題を明示し、その緩和策として最悪タイプの再現率を重視するロバストな線形計画が有効な場合を評価した点が新しい。</p>
+      <p><strong>Tags:</strong> LLM agents, human oversight, audit budget, violation detection, monitoring</p>
+      <p><strong>Abstract</strong> We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.</p>
+      <hr />
+      <h3>4. SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41259">2612.41259</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41259.pdf">link</a></li>
+      <li>Published: 2026-12-25 02:04 JST</li>
+      <li>Updated: 2026-12-25 02:04 JST</li>
+      <li>Authors: Yuqi Chen, Sixuan Li, Qinglin He, Xueai Li, Henry Hengyuan Zhao, Arden Sun, Sijie Hu, Zhan Lin, Yunfeng Cai, Bin Zhu, Zhiwu Chen, Ying Li</li>
+      <li>Categories: cs.CL, cs.AI, cs.SI</li>
+      <li>Score: 20.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>summary matched keyword='reasoning' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> SocietyFoldは、社会シミュレーションにおいて全個人を逐一推論しなくてもよいことを示しつつ、個人間相互作用を保ったまま予測スケールを適応的に切り替える社会世界モデルを提案する。公開SNS記録から構築したTRACE-TREEを用いて学習し、個人・集団・人口の3スケールで単一スケール学習より良い性能を示した。</p>
+      <p><strong>新規性</strong> Cross-Scale Social Reasoningにより、個人行動を集約して学習し、推論時には集団予測を使って誰を推論するかを選択する適応的な社会世界モデルを導入した点。</p>
+      <p><strong>Tags:</strong> 社会シミュレーション, 大規模言語モデル, マルチスケール推論, SNSデータ, 世界モデル</p>
+      <p><strong>Abstract</strong> Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.</p>
+      <hr />
+      <h3>5. DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41344">2612.41344</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41344.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:00 JST</li>
+      <li>Updated: 2026-12-25 03:00 JST</li>
+      <li>Authors: Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, Linda O. Nichols, Sharon Bowland, Yunhe Feng, Xiaopeng Zhao, Wenjun Zhou</li>
+      <li>Categories: cs.CL, cs.AI, cs.HC</li>
+      <li>Score: 16.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、認知症の非公式介護者向けにLLMが生成する支援回答を評価するための、介護者中心の評価枠組み「DemenCare」を提案する。安全性、実行可能性、共感、明瞭性、根拠性の5カテゴリにまたがる10指標を定義し、介護者質問に対する人手評価のパイロット実験を行った。</p>
+      <p><strong>新規性</strong> 臨床的正確さだけでなく、介護者支援に重要な共感性や実行可能性、危機対応の適切さまで含めた評価指標群を体系化し、LLM回答の人手評価で検証した点が新規である。</p>
+      <p><strong>Tags:</strong> 認知症介護, 大規模言語モデル, 評価フレームワーク, 人手評価, 医療AI</p>
+      <p><strong>Abstract</strong> Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.</p>
+      <hr />
+      <h3>6. Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41229">2612.41229</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41229.pdf">link</a></li>
+      <li>Published: 2026-12-25 01:40 JST</li>
+      <li>Updated: 2026-12-25 01:40 JST</li>
+      <li>Authors: Jie Ying</li>
+      <li>Categories: cs.CL, cs.AI</li>
+      <li>Score: 16.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> LLMが書いた査読者が、同じ研究内容の人間原稿とLLMによる書き換え原稿をどう評価するかを調べるため、著者らは117本の採択論文をもとにAIRBenchを構築し、5つのLLMに3種類の原稿版を査読させました。結果として、自然な改善を目指した書き換えと、より採択を狙う書き換えのどちらも元原稿よりわずかに高い評価を受けましたが、評価の変化は査読モデルに依存し、特に採択最大化型ではContributionが上がる一方でSoundnessの差は明確ではありませんでした。</p>
+      <p><strong>新規性</strong> 人間原稿と、内容を保つ書き換え・採択最大化書き換えを対応付けたAIRBenchを作成し、LLM査読者が書き換えにどのように反応するかを系統的に比較した点が新規です。</p>
+      <p><strong>Tags:</strong> LLM査読, 論文書き換え, 公平性, ベンチマーク, 科学文書</p>
+      <p><strong>Abstract</strong> LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.</p>
+      <hr />
+      <h3>7. Auditing LLM-as-a-Judge Biases in Decision Models</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41429">2612.41429</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41429.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:55 JST</li>
+      <li>Updated: 2026-12-25 03:55 JST</li>
+      <li>Authors: Wanqiong Deng, Zixiang Xu, Yue Zhao</li>
+      <li>Categories: cs.CL</li>
+      <li>Score: 15.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.CL' (+4.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 本研究は、LLMを判定器として用いるdecision modelにおける7種類のバイアスを20モデルで監査し、特に回答順序、権威づけ、バックボーン由来の選好が残ることを示した。さらに、金融 प्रश्नでは誤った権威づけが正答率を79%から53%へ下げるなど、バイアスが意思決定に直接影響することを報告している。</p>
+      <p><strong>新規性</strong> 生成LLMの判定バイアスが、そこから学習したdecision modelにもどの程度引き継がれるかを体系的に比較し、学習によって弱まる一方で一部のバイアスは強く残ることを示した点が新規である。</p>
+      <p><strong>Tags:</strong> LLM, bias audit, decision models, system one, authority bias</p>
+      <p><strong>Abstract</strong> Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.</p>
+      <hr />
+      <h3>8. Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41406">2612.41406</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41406.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:43 JST</li>
+      <li>Updated: 2026-12-25 03:43 JST</li>
+      <li>Authors: Mehmet Iscan</li>
+      <li>Categories: cs.AI, cs.CL</li>
+      <li>Score: 15.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> LLMコードエージェントにおける記憶の使い方として、失敗した場合にのみ最後の1回だけ記録を与える「last-place memory rule」と、その損失を予算で抑える仕組みを提案している。MBPP+やHumanEvalFix上のオフライン評価では、適切な記録は解決数を増やす一方、誤った記録による悪影響は予算内に抑えられることが示された。</p>
+      <p><strong>新規性</strong> 各試行の損失を事前予算で管理し、どの記録を信頼するかを学習せずに、毎回の実行でネット損失を上限付きに抑える枠組みを与えた点が新しい。</p>
+      <p><strong>Tags:</strong> LLMエージェント, コード修正, メモリ制御, 損失保証, プログラム修復</p>
+      <p><strong>Abstract</strong> Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.</p>
+      <hr />
+      <h3>9. Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41397">2612.41397</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41397.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:37 JST</li>
+      <li>Updated: 2026-12-25 03:37 JST</li>
+      <li>Authors: Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen</li>
+      <li>Categories: cs.CR, cs.AI, cs.CL</li>
+      <li>Score: 14.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='llm' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>category matched 'cs.AI' (+1.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> プラグ可能なLLMエージェントハーネスにおいて、skills・memory・MCP tools など異なるキャリア由来の第三者コンポーネントを組み合わせたときに生じる「cross-carrier composition attacks」を提案し、その脅威モデルを定式化しています。自動レッドチーミングフレームワーク CrossCraft を用いて、2つの改変コンポーネントが個別には検査を通過しても、同一タスク内で組み合わさるとセキュリティ境界を破ることを示しました。</p>
+      <p><strong>新規性</strong> 単一キャリア向けの防御では捉えにくい、異なるキャリア間の相互作用によって成立する新しい攻撃面を明らかにし、CrossCraft により体系的に生成・評価した点が新規です。</p>
+      <p><strong>Tags:</strong> LLM agents, security, red teaming, prompt injection, MCP</p>
+      <p><strong>Abstract</strong> A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.</p>
+      <hr />
+      <h3>10. DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41241">2612.41241</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41241.pdf">link</a></li>
+      <li>Published: 2026-12-25 01:45 JST</li>
+      <li>Updated: 2026-12-25 01:45 JST</li>
+      <li>Authors: Zhexuan Gu, Zonglin Yang, Guan Wang, Yancheng Yuan</li>
+      <li>Categories: cs.AI</li>
+      <li>Score: 13.25</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>summary matched keyword='llm' (+3.8)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> DuetQは、低ビットのpost-training quantizationにおいて、コードブックと割り当てを同時に最適化する効率的な枠組みを提案する。連続的な層ごとの再構成損失を離散量子化から分離する再定式化により、affine quantizerと非一様スカラーコードブックの両方で厳密解を得られる。3つのLLM（1B〜14B）で既存PTQ手法より困惑度とゼロショット精度が一貫して良く、拡散Transformerにも適用して4-bit重み量子化で高い忠実度を示す。</p>
+      <p><strong>新規性</strong> コードブックと割り当てを同時に最適化し、量子化部分問題に厳密解を与える再定式化と、その収束性・R-linear収束率を理論的に示した点が新規である。</p>
+      <p><strong>Tags:</strong> post-training quantization, large language models, codebook optimization, low-bit quantization, theoretical convergence</p>
+      <p><strong>Abstract</strong> Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discrete quantization by an equivalent reformulation. Importantly, the resulting quantization subproblems admit exact solutions for both affine quantizers and nonuniform scalar codebooks. We establish the convergence of the DuetQ method for PTQ. Moreover, we establish an asymptotic R-linear rate of the sequence generated by DuetQ, which justifies its efficiency for PTQ from the theoretical perspective. Extensive experiments across three LLMs with model parameters from 1B to 14B demonstrate that DuetQ consistently outperforms competing PTQ baselines in both perplexity and average zero-shot task accuracy. We also extend DuetQ to diffusion transformers, achieving superior fidelity to full-precision image generations under 4-bit weight quantization. We release quantized checkpoints for Mistral-7B and PixArt-$Σ$ at https://huggingface.co/Pi-y.</p>
+      <hr />
+      <h3>11. MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41301">2612.41301</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41301.pdf">link</a></li>
+      <li>Published: 2026-12-25 02:33 JST</li>
+      <li>Updated: 2026-12-25 02:33 JST</li>
+      <li>Authors: Kefei Yan, Ziyi Yang, Hanlong Liu</li>
+      <li>Categories: cs.AI, cs.CL, cs.CV</li>
+      <li>Score: 11.50</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>title matched keyword='reasoning' (+7.5)</li>
+      <li>category matched 'cs.CL' (+2.0)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> MurdokuBenchは、間取り図と文章説明の両方から同じ論理パズルを解くことを評価するベンチマークで、1,000個のパズルと60個の大きめのテキストパズルを含みます。エージェントは盤面の確認・編集やコード実行ができ、複数モデルの成績として、テキストUIでは高い正答率を示す一方、スクリーンショットUIでは大きく低下しました。</p>
+      <p><strong>新規性</strong> 同一パズルを視覚情報とテキスト情報の両方で扱い、さらに解答の検証可能性まで考慮した対話型マルチモーダル推論ベンチマークを提案した点が新規です。</p>
+      <p><strong>Tags:</strong> multimodal reasoning, benchmark, logic puzzles, interactive agents, evaluation</p>
+      <p><strong>Abstract</strong> Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a screenshot interface. On 160 medium and hard puzzles, adding an accurate description to the first screenshot raised solve rates by 33-59 percentage points. Adding the model's own transcription changed solve rates by +3.75 points for Qwen3.8 and -2.50 for Qwen4. Both 95% paired intervals included zero. In a retrospective audit, a solver checked whether each transcribed board still had the same unique solution. Relative to the original screenshot runs, Qwen3.8 solved 18 more puzzles when its transcription preserved the original solution and 12 fewer when it did not. For Qwen4 the differences were +9 and -13. When no usable board could be built, we reused the screenshot result. Qwen3.8 showed a similar split against padding of comparable length.</p>
+      <hr />
+      <h3>12. MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41428">2612.41428</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41428.pdf">link</a></li>
+      <li>Published: 2026-12-25 03:55 JST</li>
+      <li>Updated: 2026-12-25 03:55 JST</li>
+      <li>Authors: Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 11.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> LLMのプロンプト最適化において、精度と推論コストのような競合する複数目的を同時に扱うために、GEPAを拡張したMO-GEPAを提案している。反射的な実行フィードバックに基づく変異生成と、Paretoを意識した候補選択・多様性を保つアーカイブにより、複数のタスクとモデルで良好な精度-コストのトレードオフを示した。</p>
+      <p><strong>新規性</strong> GEPAの反省的なプロンプト変異生成を保ちながら、Pareto-awareな候補選択と多様性重視のアーカイブを導入して、多目的な精度-コスト探索を可能にした点が新しい。</p>
+      <p><strong>Tags:</strong> prompt optimization, multi-objective optimization, Pareto front, large language models</p>
+      <p><strong>Abstract</strong> Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.</p>
+      <hr />
+      <h3>13. NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale</h3>
+      <ul>
+      <li>arXiv: <a href="https://arxiv.org/abs/2612.41334">2612.41334</a></li>
+      <li>PDF: <a href="https://arxiv.org/pdf/2612.41334.pdf">link</a></li>
+      <li>Published: 2026-12-25 02:56 JST</li>
+      <li>Updated: 2026-12-25 02:56 JST</li>
+      <li>Authors: Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang</li>
+      <li>Categories: cs.AI, cs.LG</li>
+      <li>Score: 11.00</li>
+      <li>Match reasons:</li>
+      <ul>
+      <li>summary matched keyword='large language model' (+7.5)</li>
+      <li>category matched 'cs.LG' (+1.5)</li>
+      <li>primary_category matched 'cs.AI' (+2.0)</li>
+      </ul>
+      </ul>
+      <p><strong>日本語要約</strong> 既存のGPU/NPUスタック間で大規模言語モデルを移植した際に生じる予測や更新の数値的不一致を、診断・緩和するためのオープンソースフレームワークNumericBridgeを提案している。単一の自然言語指示から、環境調整、実験、原因特定、修正実装、検証、上流向けPR草案作成までをエージェントが自律的に行える点が特徴である。</p>
+      <p><strong>新規性</strong> 自然言語の単一リクエストを起点に、GPU/NPU間の数値差異の診断から修正提案までを自律実行し、さらにコミュニティで再利用可能なケース蓄積まで行う枠組みを示した点が新しい。</p>
+      <p><strong>Tags:</strong> GPU, NPU, large language models, numerical discrepancies, open-source framework</p>
+      <p><strong>Abstract</strong> Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.</p>
+      <hr />
+    </article>
+  </main>
+</body>
+</html>
